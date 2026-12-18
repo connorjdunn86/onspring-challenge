@@ -70,4 +70,4 @@ cloud-init - built into the image
 incus - runs locally / has a terraform provider
 
 # AI Disclosure
-I used Claude while working through this to better understand terraform, and to generate my IAC files. The documentation you are reading are has been my own words and the design decisions were my own ideas along with the suggestions given in the Onspring README.MD 
+I used Claude while working through this to better understand terraform, and to generate my IAC files. The documentation you are reading have been my own words and the design decisions were my own ideas along with the suggestions given in the Onspring README.MD 

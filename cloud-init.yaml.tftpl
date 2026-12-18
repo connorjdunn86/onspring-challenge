@@ -1,0 +1,15 @@
+#cloud-config
+package_update: true
+packages:
+  - nginx
+
+write_files:
+  - path: /var/www/html/index.html
+    encoding: b64
+    content: ${index_html_b64}
+    owner: root:root
+    permissions: '0644'
+    defer: true
+
+runcmd:
+  - systemctl enable --now nginx

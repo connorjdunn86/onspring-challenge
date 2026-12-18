@@ -63,7 +63,7 @@ main.tf - Declares the Incus provider, creates the container, passes in the clou
 cloud-init.yaml - First-boot instructions for the container: installs nginx and writes index.html to /var/www/html
 index.html - The page provided by Onspring
 
-#Design Choices
+# Design Choices
 nginx - lightweight and fast, good for static file
 terraform - I am more familiar with CloudFormation but I know this is what you primarily use and wanted a chance to experiment with it
 cloud-init - built into the image
